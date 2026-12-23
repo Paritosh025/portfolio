@@ -2,7 +2,9 @@
 
 **Agentic AI & LLM Systems | RAG & NLP**
 
-I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG systems, deploy them on AWS, and test them with real measurements. I'm also a co-author of an ICPR 2024 paper on text generation.
+I'm a Master's student in Data Science at TU Dortmund. I work on different kinds of AI agents, from multi-agent trip planners to secure RAG assistants, and I want to keep building in this field. I'm also a co-author of an ICPR 2024 paper on text generation.
+
+**Website:** https://paritosh025.github.io/portfolio/
 
 📍 Dortmund, Germany. **Open to internships and working student roles in AI and LLM engineering.**
 
@@ -88,7 +90,3 @@ Focus areas: Statistical Learning, Deep Learning, Big Data Analytics, Applied Ba
 
 **B.Tech Computer Science and Engineering, IIIT Una** (2020 to 2024)<br>
 Focus areas: Machine Learning, Deep Learning, NLP, Database Management Systems, Data Structures & Algorithms, Linear Algebra, Probability & Statistics
-
-## Certification
-
-**Image Processing with MATLAB**, MathWorks, October 2023
