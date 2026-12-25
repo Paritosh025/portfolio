@@ -70,16 +70,17 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 
 *January 2023 to May 2023*
 
-- Built an **automatic radiology report generator** in TensorFlow/Keras that writes the findings of a medical report from a patient's frontal and lateral chest X-rays, to reduce radiologists' workload.
-- Prepared the Indiana University dataset (**7,470 X-rays**, **3,955 XML reports**) with Python, Pandas and OpenCV: cleaned the report text and paired the images with their findings for **3,350 patients**.
-- Trained an **encoder-decoder model with attention**: CheXNet (DenseNet-121) image features, 300-dimensional GloVe embeddings and a 256-unit GRU decoder that focuses on different image regions for each word.
-- Split the data **by patient** (2,500 train / 500 validation / 350 test), so no person's X-rays leak into testing.
+- Built an **automatic radiology report generator** in TensorFlow/Keras that writes the findings section of a report from a patient's frontal and lateral chest X-rays, to reduce radiologists' workload.
+- Created the Indiana University data pipeline (Python, Pandas, OpenCV): parsed **3,955 XML reports**, paired **7,470 X-rays** with their findings for **3,350 patients** and split them **by patient** (2,500 / 500 / 350) to prevent leakage.
+- Trained an **encoder-decoder model with attention**: CheXNet (DenseNet-121) features of both views, GloVe word embeddings (300-d) and a 256-unit GRU decoder that attends to different image regions for each word.
+- Found that **78%** of the training targets were padding and fixed the loss masking; added rare-word loss weights, early stopping and beam search, tuned on the validation patients.
+- Raised **BLEU-1 from 0.19 to 0.41** and **BLEU-4 from 0.06 to 0.12** over the original model on **350 test patients**.
 
 ## Technical Skills
 
 - **Agentic AI & LLMs:** LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation, LangSmith, Prompt Engineering
 - **Machine Learning & NLP:** PyTorch, TensorFlow, Hugging Face Transformers, GPT-2, T5, LSTM, Computer Vision (ViT, ResNet, EfficientNet), scikit-learn, ONNX Runtime
-- **Backend & Cloud:** FastAPI, PostgreSQL, Pinecone, Docker, Linux, GitHub Actions, pytest, AWS (S3, ECR, EC2)
+- **Backend & Cloud:** FastAPI, REST APIs, PostgreSQL, Pinecone, Docker, Linux, Git, GitHub Actions, CI/CD, pytest, AWS (S3, ECR, EC2)
 - **Data Science:** Pandas, NumPy, Statistical Modeling, Simulation-Based Inference, Model Evaluation
 - **Programming:** Python, SQL, C/C++, JavaScript
 - **Languages:** English (C1, fluent), German (B1, in progress)

@@ -379,12 +379,13 @@
           <h3>Radiology report generation</h3>
           <p class="paper__role">Research Intern, IIT Patna · January to May 2023</p>
           <ul class="points">
-            <li>Built an <b>automatic radiology report generator</b> that writes the findings of a medical report from a patient's frontal and lateral chest X-rays, to reduce radiologists' workload.</li>
-            <li>Prepared the Indiana University dataset (<b>7,470 X-rays</b>, <b>3,955 XML reports</b>) with Python, Pandas and OpenCV, pairing the images with their findings for <b>3,350 patients</b>.</li>
-            <li>Trained an <b>encoder-decoder model with attention</b>: CheXNet (DenseNet-121) image features, 300-dimensional GloVe embeddings and a 256-unit GRU decoder.</li>
-            <li>Split the data <b>by patient</b> (2,500 train / 500 validation / 350 test), so no person's X-rays leak into testing.</li>
+            <li>Built an <b>automatic radiology report generator</b> in TensorFlow/Keras that writes the findings section of a report from a patient's frontal and lateral chest X-rays, to reduce radiologists' workload.</li>
+            <li>Created the Indiana University data pipeline (Python, Pandas, OpenCV): parsed <b>3,955 XML reports</b>, paired <b>7,470 X-rays</b> with their findings for <b>3,350 patients</b> and split them <b>by patient</b> (2,500 / 500 / 350) to prevent leakage.</li>
+            <li>Trained an <b>encoder-decoder model with attention</b>: CheXNet (DenseNet-121) features of both views, GloVe word embeddings (300-d) and a 256-unit GRU decoder that attends to different image regions for each word.</li>
+            <li>Found that <b>78%</b> of the training targets were padding and fixed the loss masking; added rare-word loss weights, early stopping and <b>beam search</b>, tuned on the validation patients.</li>
+            <li>Raised <b>BLEU-1 from 0.19 to 0.41</b> and <b>BLEU-4 from 0.06 to 0.12</b> over the original model on <b>350 test patients</b>.</li>
           </ul>
-          <ul class="tags tags--sm"><li>TensorFlow</li><li>CheXNet</li><li>Attention</li><li>OpenCV</li><li>Pandas</li></ul>
+          <ul class="tags tags--sm"><li>TensorFlow</li><li>CheXNet</li><li>Attention</li><li>Beam search</li><li>BLEU</li><li>OpenCV</li></ul>
         </article>
       </div>
     </section>
@@ -410,7 +411,7 @@
         <div class="skill-card spotlight reveal">
           <h3><span class="skill-card__dot" style="--c:var(--pink)"></span>Backend &amp; Cloud</h3>
           <ul class="tags tags--sm">
-            <li>FastAPI</li><li>PostgreSQL</li><li>Pinecone</li><li>Docker</li><li>Linux</li><li>GitHub Actions</li><li>pytest</li><li>AWS S3</li><li>AWS ECR</li><li>AWS EC2</li>
+            <li>FastAPI</li><li>REST APIs</li><li>PostgreSQL</li><li>Pinecone</li><li>Docker</li><li>Linux</li><li>Git</li><li>GitHub Actions</li><li>CI/CD</li><li>pytest</li><li>AWS S3</li><li>AWS ECR</li><li>AWS EC2</li>
           </ul>
         </div>
         <div class="skill-card spotlight reveal">
