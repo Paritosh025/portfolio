@@ -70,9 +70,10 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 
 *January 2023 to May 2023*
 
-- Worked on radiology report generation, an emerging research area, using deep learning and **7,470 chest X-rays** to draft medical reports, with the goal of reducing doctors' workload and giving patients faster results.
-- Prepared the Indiana University dataset with Python, Pandas and OpenCV: parsed **3,955 XML reports**, cleaned the text and paired the images with their findings.
-- Trained a CNN-LSTM image captioning model in TensorFlow/Keras (121-layer CheXNet, 200-dimensional GloVe embeddings, 256-unit LSTM) and tested it with different train/test splits.
+- Built an **automatic radiology report generator** in TensorFlow/Keras that writes the findings of a medical report from a patient's frontal and lateral chest X-rays, to reduce radiologists' workload.
+- Prepared the Indiana University dataset (**7,470 X-rays**, **3,955 XML reports**) with Python, Pandas and OpenCV: cleaned the report text and paired the images with their findings for **3,350 patients**.
+- Trained an **encoder-decoder model with attention**: CheXNet (DenseNet-121) image features, 300-dimensional GloVe embeddings and a 256-unit GRU decoder that focuses on different image regions for each word.
+- Split the data **by patient** (2,500 train / 500 validation / 350 test), so no person's X-rays leak into testing.
 
 ## Technical Skills
 
