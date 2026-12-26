@@ -171,6 +171,7 @@
           <ul class="points">
             <li>A LangGraph supervisor runs flight, hotel, weather and policy agents <b>in parallel</b>, with live travel data from 3 MCP servers.</li>
             <li>A manager <b>approves each trip</b> or sends it back for changes. PostgreSQL checkpoints keep paused trips safe through restarts.</li>
+            <li>An <b>n8n workflow</b> connects the agent API to email: a form takes the trip request, the manager gets the policy violations by email and approves or asks for changes, and every decision is saved in an audit log.</li>
           </ul>
 
           <details class="more">
@@ -183,7 +184,7 @@
           </details>
 
           <ul class="tags">
-            <li>LangGraph</li><li>MCP</li><li>Corrective RAG</li><li>FastAPI</li><li>PostgreSQL</li><li>ONNX Runtime</li><li>AWS</li>
+            <li>LangGraph</li><li>MCP</li><li>n8n</li><li>Corrective RAG</li><li>FastAPI</li><li>PostgreSQL</li><li>ONNX Runtime</li><li>AWS</li>
           </ul>
           <div class="project__actions">
             <a class="btn btn--primary" href="https://github.com/Paritosh025/trippolicy-copilot" target="_blank" rel="noopener">View code on GitHub <span aria-hidden="true">↗</span></a>
@@ -399,7 +400,7 @@
         <div class="skill-card spotlight reveal">
           <h3><span class="skill-card__dot" style="--c:var(--teal)"></span>Agentic AI &amp; LLMs</h3>
           <ul class="tags tags--sm">
-            <li>LangGraph</li><li>LangChain</li><li>Multi-Agent Systems</li><li>RAG</li><li>MCP</li><li>OpenAI API</li><li>AWS Bedrock</li><li>Guardrails</li><li>LLM Evaluation</li><li>LangSmith</li><li>Prompt Engineering</li>
+            <li>LangGraph</li><li>LangChain</li><li>Multi-Agent Systems</li><li>RAG</li><li>MCP</li><li>OpenAI API</li><li>AWS Bedrock</li><li>Guardrails</li><li>LLM Evaluation</li><li>LangSmith</li><li>n8n</li><li>Prompt Engineering</li>
           </ul>
         </div>
         <div class="skill-card spotlight reveal">
