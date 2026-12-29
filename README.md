@@ -20,11 +20,12 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 
 - **Multi-agent system:** a LangGraph supervisor runs flight, hotel, weather and policy agents in parallel, with live travel data from 3 MCP servers.
 - **Human approval:** a manager approves each trip or sends it back for changes. PostgreSQL checkpoints keep paused trips safe through restarts.
+- **Workflow automation:** an n8n workflow connects the agent API to email: a form takes the trip request, the manager gets the policy violations by email and approves or asks for changes, and every decision is saved in an audit log.
 - **Corrective RAG:** improved policy search with clause-aware chunking and an ONNX cross-encoder reranker. The right clause now ranks first (hit@1) for **96%** of test questions, up from **77%**.
 - **Policy checks:** combined rules in code with LLM judgment, raising detected policy violations from **29% to 100%** on a live 10-trip benchmark, confirmed in a second run.
 - **Speed and cost:** cut planning time by **52%** (42.4 s to 20.5 s) and cost per trip by **33%** on the same benchmark.
 
-`LangGraph` `MCP` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
+`LangGraph` `MCP` `n8n` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
 
 ### NeedToKnow: Secure Enterprise RAG Assistant ([GitHub](https://github.com/Paritosh025/needtoknow-ai))
 
@@ -36,7 +37,7 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 - **Agentic RAG:** a LangGraph workflow on AWS Bedrock checks the evidence first, then answers, rewrites the query or refuses. It answered **29 of 29** test questions correctly, typically in **2.4 s**.
 - **Guardrails:** regex checks and Amazon Bedrock Guardrails raised blocked prompt injections from **88.5% to 100%** on a red-team set and stopped 9 of 10 unseen attacks.
 - **Privacy and audit:** output checks mask personal data (emails, phone numbers, IBANs, tax IDs) and block leaked credentials, with an audit trail of every chat request.
-- **CI/CD and deployment:** a GitHub Actions pipeline runs **161 tests** and prompt-injection checks on every code change, then builds a Docker image and deploys it through Amazon ECR to EC2.
+- **CI/CD and deployment:** a GitHub Actions pipeline runs **161 tests**, security scans (Bandit, pip-audit) and prompt-injection checks on every code change, then builds a Docker image and deploys it through Amazon ECR to EC2.
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
