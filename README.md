@@ -80,7 +80,7 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 ## Technical Skills
 
 - **Agentic AI & LLMs:** LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation, LangSmith, Prompt Engineering
-- **Machine Learning & NLP:** PyTorch, TensorFlow, Hugging Face Transformers, GPT-2, T5, LSTM, Computer Vision (ViT, ResNet, EfficientNet), scikit-learn, ONNX Runtime
+- **Machine Learning & NLP:** PyTorch, TensorFlow, Hugging Face Transformers, GPT-2, LSTM, Computer Vision (ViT, ResNet, EfficientNet), scikit-learn, ONNX Runtime
 - **Backend & Cloud:** FastAPI, REST APIs, PostgreSQL, Pinecone, Docker, Linux, Git, GitHub Actions, CI/CD, pytest, AWS (S3, ECR, EC2)
 - **Data Science:** Pandas, NumPy, Statistical Modeling, Simulation-Based Inference, Model Evaluation
 - **Programming:** Python, SQL, C/C++, JavaScript
