@@ -37,7 +37,7 @@ I'm a Master's student in Data Science at TU Dortmund. I work on different kinds
 - **Agentic RAG:** a LangGraph workflow on AWS Bedrock checks the evidence first, then answers, rewrites the query or refuses. It answered **29 of 29** test questions correctly, typically in **2.4 s**.
 - **Guardrails:** regex checks and Amazon Bedrock Guardrails raised blocked prompt injections from **88.5% to 100%** on a red-team set and stopped 9 of 10 unseen attacks.
 - **Privacy and audit:** output checks mask personal data (emails, phone numbers, IBANs, tax IDs) and block leaked credentials, with an audit trail of every chat request.
-- **CI/CD and deployment:** a GitHub Actions pipeline runs **161 tests**, security scans (Bandit, pip-audit) and prompt-injection checks on every code change, then builds a Docker image and deploys it through Amazon ECR to EC2.
+- **CI/CD and deployment:** a GitHub Actions pipeline runs **169 tests**, security scans (Bandit, pip-audit) and prompt-injection checks on every code change, then builds a Docker image and deploys it through Amazon ECR to EC2.
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
