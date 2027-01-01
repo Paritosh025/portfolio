@@ -238,7 +238,7 @@
             <ul class="points">
               <li><b>Guardrails:</b> regex checks and Amazon Bedrock Guardrails raised blocked prompt injections from 88.5% to 100% on a red-team set and stopped 9 of 10 unseen attacks.</li>
               <li><b>Privacy and audit:</b> output checks mask personal data (emails, phone numbers, IBANs, tax IDs) and block leaked credentials, with an audit trail of every chat request.</li>
-              <li><b>Checking the AI judge:</b> the LLM that grades answers was itself tested on 37 live answers, 8 of them broken on purpose. Against blind second labels it agreed on 36 of 37 (Cohen's kappa 0.92) and caught 7 of 8 planted errors; the one miss was a small number change.</li>
+              <li><b>Checking the AI judge:</b> the LLM that grades answers was itself tested on 37 live answers, 8 of them broken on purpose. Against my own blind labels it agreed on 36 of 37 (Cohen's kappa 0.92) and caught 7 of 8 planted errors; the one miss was a small number change.</li>
               <li><b>CI/CD and deployment:</b> a GitHub Actions pipeline runs 169 tests, security scans (Bandit, pip-audit) and prompt-injection checks on every code change, then builds a Docker image and deploys it through Amazon ECR to EC2.</li>
             </ul>
           </details>
